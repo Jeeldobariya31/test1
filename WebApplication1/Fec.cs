@@ -43,6 +43,7 @@
             double hight = Convert.ToDouble(Console.ReadLine());
             faculty.GetFacultyDetails(id, name, age, weight, hight);
             faculty.DisplayFacultyDetails();
+            //comment add 
         }
 
     }
